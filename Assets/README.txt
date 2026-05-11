@@ -1,5 +1,5 @@
 Thank you for your purchase!
-If you have any questions please send me a mesage in Codester :)
+If you have any questions please send me a message in Codester :)
 SHORT INSTRUCTIONS:
 
 IMPORTANT FOLDERS:
