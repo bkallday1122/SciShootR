@@ -12,7 +12,7 @@ public class GameMngr : MonoBehaviour
     [SerializeField] Sprite ship3;
     [SerializeField] Sprite ship4;
 
-    [Header("Game Mngr Cached Variabbles")]
+    [Header("Game Mngr Cached Variables")]
 
     [SerializeField] ButtonMngr buttonMngr;
 
