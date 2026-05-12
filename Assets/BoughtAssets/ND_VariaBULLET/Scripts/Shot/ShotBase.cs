@@ -204,7 +204,7 @@ namespace ND_VariaBULLET
                 Kill(gameObject);
         }
      
-        public virtual void RePool(IPooler poolingScript) //default re-pool Behavior. Override to to accomodate custom behaviors on repool.
+        public virtual void RePool(IPooler poolingScript) //default re-pool Behavior. Override to to accommodate custom behaviors on repool.
         {
             if (PoolBank && this is IRePoolable && !(GlobalShotBank.Instance.PoolCount > GlobalShotBank.Instance.PoolMaxSize)) //and pool available
                 poolingScript.AddToPool(this.gameObject, GlobalShotBank.Instance.transform);
