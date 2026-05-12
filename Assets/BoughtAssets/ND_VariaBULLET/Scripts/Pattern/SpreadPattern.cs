@@ -219,7 +219,7 @@ namespace ND_VariaBULLET
                 AutoRadiusToSprite = false;
                 Sprite weapon = transform.parent.parent.GetComponent<SpriteRenderer>().sprite;
 
-                if (weapon == null) { Utilities.Warn("Cant set radius to sprite as there is no parent sprite.", this, transform.parent.parent); return; }                  
+                if (weapon == null) { Utilities.Warn("Can't set radius to sprite as there is no parent sprite.", this, transform.parent.parent); return; }
 
                 if (weapon.bounds.size.x > weapon.bounds.size.y)
                     SpreadRadius = weapon.bounds.size.x / 2;
